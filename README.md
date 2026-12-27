@@ -54,3 +54,8 @@ This is not a professional diagnostic scan tool or roadworthiness assessment. It
 ## Future improvements
 
 A secure Python API, manufacturer-specific licensed code database, embedding search, evaluation dataset, LLM-generated evidence-grounded reports, and optional integration with an OBD-II reader.
+
+
+## Local Python companion API
+
+The [Portfolio Retrieval API](https://github.com/obj33/ai-portfolio-api) adds a separately runnable BM25 retrieval service, SQLite ticket metadata, bearer-token authentication, bounded JSON input, and a structured evidence contract for a future model adapter. Run the API's Python unit/integration tests and use its /retrieve endpoint with domain `motorlens` or see its README for setup. The original public demo remains entirely browser-local; it is not connected to the API or a generative LLM. The API is a local educational prototype, not production hosting.
